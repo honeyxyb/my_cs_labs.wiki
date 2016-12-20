@@ -1,3 +1,6 @@
+http://www.scala-sbt.org/0.13/docs/zh-cn/index.html
+
+
 交互模式§ 
 
 在你的项目目录下运行 sbt 不跟任何参数： 
