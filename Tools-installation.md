@@ -18,6 +18,7 @@ curl https://bintray.com/sbt/rpm/rpm | sudo tee /etc/yum.repos.d/bintray-sbt-rpm
 sudo yum install sbt
 
 Some other notes:
+yum install tree
 
 remove sbt
  yum -y remove sbt
