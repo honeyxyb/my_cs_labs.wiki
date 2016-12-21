@@ -171,3 +171,6 @@ $sed '/^$/d' thegeekstuff.txt
 8. Website Design 
 9. Software Development 
 10.Windows- Sysadmin, reboot etc.
+
+例9: 删除不匹配行
+sed -n '/pattern/p' file
