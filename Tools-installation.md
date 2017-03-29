@@ -3,6 +3,7 @@ sudo yum install git
 sudo yum install gcc-c++
 
 yum search java|grep -i --color JDK
+
 yum install java-1.8.0-openjdk-devel
 
 http://www.scala-sbt.org/
