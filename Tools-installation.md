@@ -6,6 +6,26 @@ yum search java|grep -i --color JDK
 
 yum install java-1.8.0-openjdk-devel
 
+
+dtc:
+Download dtc-1.4.0-1.el6.i686.rpm
+for CentOS 6 from EPEL i386 repository.
+Install Howto
+
+    Download the latest epel-release rpm from
+
+    http://dl.fedoraproject.org/pub/epel/6/i386/
+
+    Install epel-release rpm:
+
+    # rpm -Uvh epel-release*rpm
+
+    Install dtc rpm package:
+
+    # yum install dtc
+
+
+
 http://www.scala-sbt.org/
 
 Scala rpm
