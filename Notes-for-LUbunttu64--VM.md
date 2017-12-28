@@ -13,3 +13,8 @@ Step 1: sudo apt-get upgrade
 Step 2: sudo apt-get install libjpeg62-dev
 
 
+3.
+ubuntu 15.10安装synopsys EDA工具，例如vcs，在输入vcs后，显示/bin/sh illegal option -h
+解决办法：
+sudo rm -f /bin/sh
+sudo ln -s /bin/bash /bin/sh
