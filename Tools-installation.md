@@ -47,3 +47,11 @@ remove sbt
 Clone by using git
  git clone https://github.com/ucb-bar/?.git
 
+
+Command for Ubuntu(L)
+
+dtc:
+sudo apt-get install device-tree-compiler
+
+
+
